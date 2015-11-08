@@ -10,7 +10,7 @@ This is a rough roadmap for WinWar. There are no guarantees, I may change it at 
 - Finish sprite animations
 
 0.5
-- Support all campaign victory conditiona
+- Support all campaign victory conditions
 - Add basic mission debriefing
 - Add game logic for harvesting resources and constructing units/buildings.
 
