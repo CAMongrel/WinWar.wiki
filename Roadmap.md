@@ -14,5 +14,7 @@ This is a rough roadmap for WinWar. There are no guarantees, I may change it at 
 - Add basic mission debriefing
 - Add game logic for harvesting resources and constructing units/buildings.
 
+...
+
 1.0
 - Release
