@@ -1,3 +1,6 @@
+##Known issues
+- Compiling for both iOS and OSX at the same time is not possible due to the weird way Xamarin Studio handles Info.plists. You have to copy Info-iOS.plist or Info-OSX.plist, respectively, to Info.plist before you compile for the specific platform.
+
 ##Work-in-progress
 
 ###Introduction
