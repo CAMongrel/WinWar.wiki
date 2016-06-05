@@ -18,3 +18,6 @@ This is a rough roadmap for WinWar. There are no guarantees, I may change it at 
 
 1.0
 - Release
+
+At any time
+- Improve performance
