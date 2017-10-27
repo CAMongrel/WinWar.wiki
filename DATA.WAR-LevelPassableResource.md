@@ -1,4 +1,4 @@
-##LevelPassableResource
+## LevelPassableResource
 
 Levels are always 64x64 in size and each tile is a "short" indicating whether the tile is accessible or not.
 
