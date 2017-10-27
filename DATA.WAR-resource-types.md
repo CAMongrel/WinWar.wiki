@@ -1,0 +1,1 @@
+DATA.WAR resource types
