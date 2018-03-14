@@ -6,7 +6,7 @@
 ### Introduction
 - Play intro video -- 95%
 - Show intro text -- 95%
-- Play voice-over -- 0%
+- Play voice-over -- 90%
 
 ### Interface
 - Menus -- 80%
@@ -37,7 +37,7 @@
 - XMid Music -- 0%
 - VOC Voice sound -- 0%
 - WAV sounds -- 0%
-- Audio management -- 0%
+- Audio management -- 30%
 
 ### Videos
 - FLC Video decoding -- 100%
